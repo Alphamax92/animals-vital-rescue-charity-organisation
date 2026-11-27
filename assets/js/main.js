@@ -341,7 +341,8 @@
       try {
         const formData = new FormData(form);
         const body = new URLSearchParams(formData).toString();
-        const res = await fetch("/", {
+        const endpoint = window.location.pathname || "/";
+        const res = await fetch(endpoint, {
           method: "POST",
           headers: { "Content-Type": "application/x-www-form-urlencoded" },
           body
@@ -352,12 +353,14 @@
           status.className = "form-status is-success";
           status.textContent = "Thank you! Your message has been sent successfully.";
         } else {
-          throw new Error("Submission returned status " + res.status);
+          throw new Error("HTTP " + res.status);
         }
       } catch (err) {
         status.className = "form-status is-error";
         status.textContent =
-          "Could not send message right now (Netlify Forms activates automatically once deployed to Netlify). Please email admin@animalsvitalrescuecharityorganisation.com directly.";
+          "Could not send message right now (" +
+          (err && err.message ? err.message : "network error") +
+          "). Please email admin@animalsvitalrescuecharityorganisation.com directly.";
       } finally {
         if (submitBtn) submitBtn.disabled = false;
       }
