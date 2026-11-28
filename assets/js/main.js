@@ -34,6 +34,11 @@
       description: "Read posts and educate yourself on the right way to treat farm animals."
     },
     {
+      title: "Why Cage-Free Farming Makes Sense for Both Animals and Nigerian Farmers",
+      url: "why-cage-free-farming-makes-sense-for-both-animals-and-nigerian-farmers.html",
+      description: "November 28, 2026 — How cage-free systems improve hen welfare, lower veterinary costs, and build market value."
+    },
+    {
       title: "No Excuse for Abuse: Fighting for Cage-Free Chickens in Africa",
       url: "no-excuse-for-abuse-fighting-for-cage-free-chickens-in-africa.html",
       description: "February 16, 2024 — Advocating for Nigeria's chicken farms to adopt cage-free systems."
