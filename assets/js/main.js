@@ -365,7 +365,7 @@
         status.textContent =
           "Could not send message right now (" +
           (err && err.message ? err.message : "network error") +
-          "). Please email admin@animalvtalrecuecharity.netlify.app directly.";
+          "). Please email admin@animalvitalrecuecharityorganisation.netlify.app directly.";
       } finally {
         if (submitBtn) submitBtn.disabled = false;
       }
