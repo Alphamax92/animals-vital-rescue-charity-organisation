@@ -36,12 +36,12 @@
     {
       title: "Teaching Empathy Early: Why Youth Education Is Key to Farm Animal Welfare",
       url: "teaching-empathy-early-why-youth-education-is-key-to-farm-animal-welfare.html",
-      description: "November 28, 2026 — How school workshops and youth volunteer programs build lasting empathy for farm animals."
+      description: "September 18, 2026 — How school workshops and youth volunteer programs build lasting empathy for farm animals."
     },
     {
       title: "Why Cage-Free Farming Makes Sense for Both Animals and Nigerian Farmers",
       url: "why-cage-free-farming-makes-sense-for-both-animals-and-nigerian-farmers.html",
-      description: "November 28, 2026 — How cage-free systems improve hen welfare, lower veterinary costs, and build market value."
+      description: "September 4, 2026 — How cage-free systems improve hen welfare, lower veterinary costs, and build market value."
     },
     {
       title: "No Excuse for Abuse: Fighting for Cage-Free Chickens in Africa",
