@@ -34,6 +34,11 @@
       description: "Read posts and educate yourself on the right way to treat farm animals."
     },
     {
+      title: "5 Ways to Volunteer for Farm Animal Welfare Without Working on a Farm",
+      url: "5-ways-to-volunteer-for-farm-animal-welfare-without-working-on-a-farm.html",
+      description: "October 12, 2026 — Five practical ways to volunteer through outreach, digital advocacy, research, storytelling, and events."
+    },
+    {
       title: "Teaching Empathy Early: Why Youth Education Is Key to Farm Animal Welfare",
       url: "teaching-empathy-early-why-youth-education-is-key-to-farm-animal-welfare.html",
       description: "September 18, 2026 — How school workshops and youth volunteer programs build lasting empathy for farm animals."
