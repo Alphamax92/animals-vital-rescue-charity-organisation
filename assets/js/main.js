@@ -34,6 +34,11 @@
       description: "Read posts and educate yourself on the right way to treat farm animals."
     },
     {
+      title: "Why Animal Welfare Is Also a Public Health Issue",
+      url: "why-animal-welfare-is-also-a-public-health-issue.html",
+      description: "October 26, 2026 — How humane, lower-density farming reduces disease spread and antibiotic overuse."
+    },
+    {
       title: "5 Ways to Volunteer for Farm Animal Welfare Without Working on a Farm",
       url: "5-ways-to-volunteer-for-farm-animal-welfare-without-working-on-a-farm.html",
       description: "October 12, 2026 — Five practical ways to volunteer through outreach, digital advocacy, research, storytelling, and events."
